@@ -1,0 +1,6 @@
+@TemperatureBackend_HostAddress = http://localhost:5114
+
+GET {{TemperatureBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
